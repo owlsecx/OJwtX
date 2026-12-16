@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# OJwtX runtime config / output (written under ~/OJwtX)
+/OJwtX/
+
+# compiled binary
+OJwtX
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

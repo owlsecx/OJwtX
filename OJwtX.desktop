@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OJwtX
+GenericName=JWT / JWS Security Analyzer
+Comment=JWT/JWS security analyzer — decode & audit tokens: alg=none, weak-HMAC cracking, confusion attacks, claim/expiry checks, JWKS, forge (lab), batch & Bearer extraction
+Exec=x-terminal-emulator -e bash -c "OJwtX; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OCipher;
+Keywords=OJwtX;owlsec;jwt;jws;jwks;token;hmac;security;audit;
+StartupNotify=true
