@@ -304,7 +304,7 @@ def module_about() -> None:
     info(f"Version : {__version__} — Professional Edition")
     info(f"Author  : {__author__}")
     info(f"Website : {__website__}")
-    info(f"License : MIT")
+    info(f"License : GPL-3.0")
     info(f"Config  : {_CONFIG_FILE}")
     info(f"Save dir: {CONFIG.get('save_dir')}")
     print()
