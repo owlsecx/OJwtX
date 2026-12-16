@@ -19,8 +19,7 @@ decode · alg=none · weak-HMAC crack · confusion attacks · claims · JWKS · 
 
 ---
 
-> ⚠️ **AUTHORISED SECURITY TESTING USE ONLY.** Analyse and forge tokens only in
-> labs or against systems you are permitted to test.
+> ⚠️ **AUTHORISED USE ONLY** — Analyse and forge tokens only in labs or against systems you are permitted to test. Unauthorised use is illegal.
 
 ## 📌 Overview
 
@@ -57,6 +56,12 @@ diff, and lab-only forging to prove the finding, all offline and scriptable.
 - **Exports** — TXT / JSON / CSV, `--export-wordlist`
 - **Self-test** (`--selftest`)
 - Interactive menu-driven TUI and a full non-interactive CLI
+
+## ⚙️ Requirements
+
+- **Linux**
+- Prebuilt binary: nothing else needed
+- From source: Python 3.8+, standard library only
 
 ## 📥 Install
 
